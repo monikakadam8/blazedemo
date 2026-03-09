@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-BlazeDemo_Test_Suite" class="navigator-link">
+              <span class="suite-name border-failed">BlazeDemo Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span>C:\monika_seleniumdemos\blazedemo-automation11\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">4 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span>4 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-BlazeDemo_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">9 methods, 3 failed,   6 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-BlazeDemo_Test_Suite" class="hide-methods failed suite-BlazeDemo_Test_Suite"> (hide)</a> <!-- hide-methods failed suite-BlazeDemo_Test_Suite -->
+                      <a href="#" panel-name="suite-BlazeDemo_Test_Suite" class="show-methods failed suite-BlazeDemo_Test_Suite"> (show)</a> <!-- show-methods failed suite-BlazeDemo_Test_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-BlazeDemo_Test_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.NegativeTest" class="method navigator-link" hash-for-method="testBlankCreditCard">testBlankCreditCard</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.NegativeTest" class="method navigator-link" hash-for-method="testInvalidCreditCardCharacters">testInvalidCreditCardCharacters</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.NegativeTest" class="method navigator-link" hash-for-method="testSameDepartureAndDestination">testSameDepartureAndDestination</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-BlazeDemo_Test_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-BlazeDemo_Test_Suite" class="hide-methods passed suite-BlazeDemo_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-BlazeDemo_Test_Suite -->
+                      <a href="#" panel-name="suite-BlazeDemo_Test_Suite" class="show-methods passed suite-BlazeDemo_Test_Suite"> (show)</a> <!-- show-methods passed suite-BlazeDemo_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-BlazeDemo_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.FlightBookingTest" class="method navigator-link" hash-for-method="testCompleteFlightBooking">testCompleteFlightBooking</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.FlightBookingTest" class="method navigator-link" hash-for-method="testHomePageLoads">testHomePageLoads</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.DataDrivenTest" class="method navigator-link" hash-for-method="testMultipleBookings(Paris, London, Bob Johnson, 22 Elm St, Paris, IL, 61944, 5500005555555559, 06, 2026, Bob Johnson)">testMultipleBookings(Paris, London, Bob Johnson, 22 Elm St, Paris, IL, 61944, 5500005555555559, 06, 2026, Bob Johnson)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.DataDrivenTest" class="method navigator-link" hash-for-method="testMultipleBookings(Boston, New York, Alice Smith, 10 Oak Ave, Boston, MA, 02101, 4111111111111111, 11, 2025, Alice Smit...)">testMultipleBookings(Boston, New York, Alice Smith, 10 Oak Ave, Boston, MA, 02101, 4111111111111111, 11, 2025, Alice Smit...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.DataDrivenTest" class="method navigator-link" hash-for-method="testMultipleBookings(Portland, Berlin, Carol White, 5 Pine Blvd, Portland, OR, 97201, 340000000000009, 03, 2027, Carol Wh...)">testMultipleBookings(Portland, Berlin, Carol White, 5 Pine Blvd, Portland, OR, 97201, 340000000000009, 03, 2027, Carol Wh...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-BlazeDemo_Test_Suite" title="com.blazedemo.tests.FlightBookingTest" class="method navigator-link" hash-for-method="testSearchFlightsWithValidCities">testSearchFlightsWithValidCities</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-BlazeDemo_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-BlazeDemo_Test_Suite" class="panel BlazeDemo_Test_Suite">
+          <div class="suite-BlazeDemo_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.blazedemo.tests.NegativeTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testBlankCreditCard">
+                  </a> <!-- testBlankCreditCard -->
+                  <span class="method-name">testBlankCreditCard</span>
+                  <div class="stack-trace">java.lang.AssertionError: Booking should NOT be confirmed with blank credit card expected [false] but found [true]
+	at com.blazedemo.tests.NegativeTest.testBlankCreditCard(NegativeTest.java:32)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC05: Blank credit card)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testInvalidCreditCardCharacters">
+                  </a> <!-- testInvalidCreditCardCharacters -->
+                  <span class="method-name">testInvalidCreditCardCharacters</span>
+                  <div class="stack-trace">java.lang.AssertionError: Booking should NOT succeed with invalid card characters expected [false] but found [true]
+	at com.blazedemo.tests.NegativeTest.testInvalidCreditCardCharacters(NegativeTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC06: Invalid credit card)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSameDepartureAndDestination">
+                  </a> <!-- testSameDepartureAndDestination -->
+                  <span class="method-name">testSameDepartureAndDestination</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.15.0&apos;, revision: &apos;1d14b5521b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
+Driver info: driver.version: unknown
+	at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+	at com.blazedemo.pages.HomePage.selectDestinationCity(HomePage.java:38)
+	at com.blazedemo.tests.NegativeTest.testSameDepartureAndDestination(NegativeTest.java:69)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(TC07: Same departure and destination)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BlazeDemo_Test_Suite-class-failed -->
+          <div class="suite-BlazeDemo_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.blazedemo.tests.FlightBookingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCompleteFlightBooking">
+                  </a> <!-- testCompleteFlightBooking -->
+                  <span class="method-name">testCompleteFlightBooking</span>
+                  <em>
+(TC03: Complete booking)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testHomePageLoads">
+                  </a> <!-- testHomePageLoads -->
+                  <span class="method-name">testHomePageLoads</span>
+                  <em>
+(TC01: Verify homepage loads)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testSearchFlightsWithValidCities">
+                  </a> <!-- testSearchFlightsWithValidCities -->
+                  <span class="method-name">testSearchFlightsWithValidCities</span>
+                  <em>
+(TC02: Search flights)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BlazeDemo_Test_Suite-class-passed -->
+          <div class="suite-BlazeDemo_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.blazedemo.tests.DataDrivenTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleBookings(Paris, London, Bob Johnson, 22 Elm St, Paris, IL, 61944, 5500005555555559, 06, 2026, Bob Johnson)">
+                  </a> <!-- testMultipleBookings(Paris, London, Bob Johnson, 22 Elm St, Paris, IL, 61944, 5500005555555559, 06, 2026, Bob Johnson) -->
+                  <span class="method-name">testMultipleBookings</span>
+                  <span class="parameters">(Paris,London,Bob Johnson,22 Elm St,Paris,IL,61944,5500005555555559,06,2026,Bob Johnson)</span>
+                  <em>
+(TC04: Data-driven booking test)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleBookings(Boston, New York, Alice Smith, 10 Oak Ave, Boston, MA, 02101, 4111111111111111, 11, 2025, Alice Smit...)">
+                  </a> <!-- testMultipleBookings(Boston, New York, Alice Smith, 10 Oak Ave, Boston, MA, 02101, 4111111111111111, 11, 2025, Alice Smit...) -->
+                  <span class="method-name">testMultipleBookings</span>
+                  <span class="parameters">(Boston,New York,Alice Smith,10 Oak Ave,Boston,MA,02101,4111111111111111,11,2025,Alice Smith)</span>
+                  <em>
+(TC04: Data-driven booking test)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testMultipleBookings(Portland, Berlin, Carol White, 5 Pine Blvd, Portland, OR, 97201, 340000000000009, 03, 2027, Carol Wh...)">
+                  </a> <!-- testMultipleBookings(Portland, Berlin, Carol White, 5 Pine Blvd, Portland, OR, 97201, 340000000000009, 03, 2027, Carol Wh...) -->
+                  <span class="method-name">testMultipleBookings</span>
+                  <span class="parameters">(Portland,Berlin,Carol White,5 Pine Blvd,Portland,OR,97201,340000000000009,03,2027,Carol White)</span>
+                  <em>
+(TC04: Data-driven booking test)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-BlazeDemo_Test_Suite-class-passed -->
+        </div> <!-- panel BlazeDemo_Test_Suite -->
+        <div panel-name="test-xml-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\monika_seleniumdemos\blazedemo-automation11\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;BlazeDemo Test Suite&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.blazedemo.utils.ExtentListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Smoke Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;smoke&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.blazedemo.tests.FlightBookingTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Smoke Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Functional Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;functional&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.blazedemo.tests.FlightBookingTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Functional Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Data Driven Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;datadriven&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.blazedemo.tests.DataDrivenTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Data Driven Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Negative Tests&quot;&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;negative&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.blazedemo.tests.NegativeTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Negative Tests --&gt;
+&lt;/suite&gt; &lt;!-- BlazeDemo Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for BlazeDemo Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Smoke Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Functional Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Data Driven Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Negative Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for BlazeDemo Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">datadriven</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testMultipleBookings</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">functional</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testCompleteFlightBooking</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSearchFlightsWithValidCities</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">negative</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testBlankCreditCard</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testInvalidCreditCardCharacters</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">testSameDepartureAndDestination</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">testHomePageLoads</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for BlazeDemo Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_BlazeDemo_Test_Suite');
+function tableData_BlazeDemo_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(9);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'testSameDepartureAndDestination')
+data.setCell(0, 2, 'com.blazedemo.tests.NegativeTest')
+data.setCell(0, 3, 10227);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testCompleteFlightBooking')
+data.setCell(1, 2, 'com.blazedemo.tests.FlightBookingTest')
+data.setCell(1, 3, 3688);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testMultipleBookings')
+data.setCell(2, 2, 'com.blazedemo.tests.DataDrivenTest')
+data.setCell(2, 3, 3477);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'testInvalidCreditCardCharacters')
+data.setCell(3, 2, 'com.blazedemo.tests.NegativeTest')
+data.setCell(3, 3, 3310);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testBlankCreditCard')
+data.setCell(4, 2, 'com.blazedemo.tests.NegativeTest')
+data.setCell(4, 3, 3249);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'testMultipleBookings')
+data.setCell(5, 2, 'com.blazedemo.tests.DataDrivenTest')
+data.setCell(5, 3, 3243);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'testMultipleBookings')
+data.setCell(6, 2, 'com.blazedemo.tests.DataDrivenTest')
+data.setCell(6, 3, 3165);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'testSearchFlightsWithValidCities')
+data.setCell(7, 2, 'com.blazedemo.tests.FlightBookingTest')
+data.setCell(7, 3, 958);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testHomePageLoads')
+data.setCell(8, 2, 'com.blazedemo.tests.FlightBookingTest')
+data.setCell(8, 3, 335);
+window.suiteTableData['BlazeDemo_Test_Suite']= { tableData: data, tableDiv: 'times-div-BlazeDemo_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 31 seconds</span>
+              <div id="times-div-BlazeDemo_Test_Suite">
+              </div> <!-- times-div-BlazeDemo_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for BlazeDemo Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">3 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.blazedemo.tests.FlightBookingTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">testCompleteFlightBooking</span>
+                <br/>
+                <span class="ignored-method-name">testSearchFlightsWithValidCities</span>
+                <br/>
+                <span class="ignored-method-name">testHomePageLoads</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-BlazeDemo_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.blazedemo.tests.FlightBookingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.FlightBookingTest.testHomePageLoads())</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testHomePageLoads</span>
+                <span class="method-start">4234 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testHomePageLoads status=SUCCESS method=FlightBookingTest.testHomePageLoads()[pri:0...)</span>
+                <span class="method-start">4574 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.FlightBookingTest.testCompleteFlightBooking())</span>
+                <span class="method-start">5170 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testCompleteFlightBooking</span>
+                <span class="method-start">7098 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testCompleteFlightBooking status=SUCCESS method=FlightBookingTest.testCompleteFligh...)</span>
+                <span class="method-start">10787 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.FlightBookingTest.testSearchFlightsWithValidCities())</span>
+                <span class="method-start">10985 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testSearchFlightsWithValidCities</span>
+                <span class="method-start">13098 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSearchFlightsWithValidCities status=SUCCESS method=FlightBookingTest.testSearch...)</span>
+                <span class="method-start">14058 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.blazedemo.tests.DataDrivenTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.Strin...)</span>
+                <span class="method-start">14297 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleBookings(Boston, New York, Alice Smith, 10 Oak Ave, Boston, MA, 02101, 4111111111111111, 11, 2025, Alice Smit...)</span>
+                <span class="method-start">16300 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleBookings status=SUCCESS method=DataDrivenTest.testMultipleBookings(java...)</span>
+                <span class="method-start">19466 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.Strin...)</span>
+                <span class="method-start">19691 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleBookings(Paris, London, Bob Johnson, 22 Elm St, Paris, IL, 61944, 5500005555555559, 06, 2026, Bob Johnson)</span>
+                <span class="method-start">21730 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleBookings status=SUCCESS method=DataDrivenTest.testMultipleBookings(java...)</span>
+                <span class="method-start">25208 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.Strin...)</span>
+                <span class="method-start">25403 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testMultipleBookings(Portland, Berlin, Carol White, 5 Pine Blvd, Portland, OR, 97201, 340000000000009, 03, 2027, Carol Wh...)</span>
+                <span class="method-start">27331 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testMultipleBookings status=SUCCESS method=DataDrivenTest.testMultipleBookings(java...)</span>
+                <span class="method-start">30576 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.blazedemo.tests.NegativeTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.NegativeTest.testBlankCreditCard())</span>
+                <span class="method-start">30817 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testBlankCreditCard</span>
+                <span class="method-start">32743 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testBlankCreditCard status=FAILURE method=NegativeTest.testBlankCreditCard()[pri:0,...)</span>
+                <span class="method-start">35996 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.NegativeTest.testInvalidCreditCardCharacters())</span>
+                <span class="method-start">36339 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testInvalidCreditCardCharacters</span>
+                <span class="method-start">38321 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testInvalidCreditCardCharacters status=FAILURE method=NegativeTest.testInvalidCredi...)</span>
+                <span class="method-start">41633 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(public void com.blazedemo.tests.NegativeTest.testSameDepartureAndDestination())</span>
+                <span class="method-start">41978 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testSameDepartureAndDestination</span>
+                <span class="method-start">43982 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown([TestResult name=testSameDepartureAndDestination status=FAILURE method=NegativeTest.testSameDepartur...)</span>
+                <span class="method-start">54211 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

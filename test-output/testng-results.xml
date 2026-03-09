@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="3" total="12" passed="6" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T00:07:13 IST" name="BlazeDemo Test Suite" finished-at="2026-03-10T00:08:07 IST" duration-ms="54567">
+    <groups>
+      <group name="datadriven">
+        <method signature="DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" name="testMultipleBookings" class="com.blazedemo.tests.DataDrivenTest"/>
+      </group> <!-- datadriven -->
+      <group name="negative">
+        <method signature="NegativeTest.testBlankCreditCard()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" name="testBlankCreditCard" class="com.blazedemo.tests.NegativeTest"/>
+        <method signature="NegativeTest.testInvalidCreditCardCharacters()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" name="testInvalidCreditCardCharacters" class="com.blazedemo.tests.NegativeTest"/>
+        <method signature="NegativeTest.testSameDepartureAndDestination()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" name="testSameDepartureAndDestination" class="com.blazedemo.tests.NegativeTest"/>
+      </group> <!-- negative -->
+      <group name="functional">
+        <method signature="FlightBookingTest.testCompleteFlightBooking()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" name="testCompleteFlightBooking" class="com.blazedemo.tests.FlightBookingTest"/>
+        <method signature="FlightBookingTest.testSearchFlightsWithValidCities()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" name="testSearchFlightsWithValidCities" class="com.blazedemo.tests.FlightBookingTest"/>
+      </group> <!-- functional -->
+      <group name="smoke">
+        <method signature="FlightBookingTest.testHomePageLoads()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@1f9e9475]" name="testHomePageLoads" class="com.blazedemo.tests.FlightBookingTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-03-10T00:07:13 IST" name="Smoke Tests" finished-at="2026-03-10T00:07:18 IST" duration-ms="4844">
+      <class name="com.blazedemo.tests.FlightBookingTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.FlightBookingTest@1f9e9475]" started-at="2026-03-10T00:07:13 IST" name="setUp" finished-at="2026-03-10T00:07:17 IST" duration-ms="4233" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.FlightBookingTest.testHomePageLoads()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testHomePageLoads()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@1f9e9475]" started-at="2026-03-10T00:07:17 IST" name="testHomePageLoads" description="TC01: Verify homepage loads" finished-at="2026-03-10T00:07:17 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testHomePageLoads -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.FlightBookingTest@1f9e9475]" started-at="2026-03-10T00:07:17 IST" name="tearDown" finished-at="2026-03-10T00:07:18 IST" duration-ms="222" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testHomePageLoads status=SUCCESS method=FlightBookingTest.testHomePageLoads()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@1f9e9475] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.FlightBookingTest -->
+    </test> <!-- Smoke Tests -->
+    <test started-at="2026-03-10T00:07:18 IST" name="Functional Tests" finished-at="2026-03-10T00:07:27 IST" duration-ms="9097">
+      <class name="com.blazedemo.tests.FlightBookingTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" started-at="2026-03-10T00:07:18 IST" name="setUp" finished-at="2026-03-10T00:07:20 IST" duration-ms="1928" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.FlightBookingTest.testCompleteFlightBooking()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCompleteFlightBooking()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" started-at="2026-03-10T00:07:20 IST" name="testCompleteFlightBooking" description="TC03: Complete booking" finished-at="2026-03-10T00:07:23 IST" duration-ms="3688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCompleteFlightBooking -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" started-at="2026-03-10T00:07:23 IST" name="tearDown" finished-at="2026-03-10T00:07:24 IST" duration-ms="197" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testCompleteFlightBooking status=SUCCESS method=FlightBookingTest.testCompleteFlightBooking()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" started-at="2026-03-10T00:07:24 IST" name="setUp" finished-at="2026-03-10T00:07:26 IST" duration-ms="2113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.FlightBookingTest.testSearchFlightsWithValidCities()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSearchFlightsWithValidCities()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" started-at="2026-03-10T00:07:26 IST" name="testSearchFlightsWithValidCities" description="TC02: Search flights" finished-at="2026-03-10T00:07:27 IST" duration-ms="958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchFlightsWithValidCities -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc]" started-at="2026-03-10T00:07:27 IST" name="tearDown" finished-at="2026-03-10T00:07:27 IST" duration-ms="205" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSearchFlightsWithValidCities status=SUCCESS method=FlightBookingTest.testSearchFlightsWithValidCities()[pri:0, instance:com.blazedemo.tests.FlightBookingTest@79defdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.FlightBookingTest -->
+    </test> <!-- Functional Tests -->
+    <test started-at="2026-03-10T00:07:27 IST" name="Data Driven Tests" finished-at="2026-03-10T00:07:43 IST" duration-ms="16491">
+      <class name="com.blazedemo.tests.DataDrivenTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:27 IST" name="setUp" finished-at="2026-03-10T00:07:29 IST" duration-ms="2003" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:29 IST" name="testMultipleBookings" description="TC04: Data-driven booking test" data-provider="bookingData" finished-at="2026-03-10T00:07:32 IST" duration-ms="3165" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Boston]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[New York]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Alice Smith]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[10 Oak Ave]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Boston]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[MA]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[02101]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[4111111111111111]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[11]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[2025]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Alice Smith]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleBookings -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:32 IST" name="tearDown" finished-at="2026-03-10T00:07:32 IST" duration-ms="225" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleBookings status=SUCCESS method=DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:32 IST" name="setUp" finished-at="2026-03-10T00:07:34 IST" duration-ms="2039" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:34 IST" name="testMultipleBookings" description="TC04: Data-driven booking test" data-provider="bookingData" finished-at="2026-03-10T00:07:38 IST" duration-ms="3477" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Paris]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[London]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Bob Johnson]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[22 Elm St]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Paris]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[IL]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[61944]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[5500005555555559]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[06]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[2026]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Bob Johnson]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleBookings -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:38 IST" name="tearDown" finished-at="2026-03-10T00:07:38 IST" duration-ms="194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleBookings status=SUCCESS method=DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:38 IST" name="setUp" finished-at="2026-03-10T00:07:40 IST" duration-ms="1928" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:40 IST" name="testMultipleBookings" description="TC04: Data-driven booking test" data-provider="bookingData" finished-at="2026-03-10T00:07:43 IST" duration-ms="3243" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Portland]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Berlin]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Carol White]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[5 Pine Blvd]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Portland]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[OR]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[97201]]>
+              </value>
+            </param>
+            <param index="7">
+              <value>
+                <![CDATA[340000000000009]]>
+              </value>
+            </param>
+            <param index="8">
+              <value>
+                <![CDATA[03]]>
+              </value>
+            </param>
+            <param index="9">
+              <value>
+                <![CDATA[2027]]>
+              </value>
+            </param>
+            <param index="10">
+              <value>
+                <![CDATA[Carol White]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleBookings -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47]" started-at="2026-03-10T00:07:43 IST" name="tearDown" finished-at="2026-03-10T00:07:43 IST" duration-ms="204" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testMultipleBookings status=SUCCESS method=DataDrivenTest.testMultipleBookings(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.blazedemo.tests.DataDrivenTest@1f760b47] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.DataDrivenTest -->
+    </test> <!-- Data Driven Tests -->
+    <test started-at="2026-03-10T00:07:44 IST" name="Negative Tests" finished-at="2026-03-10T00:08:07 IST" duration-ms="23707">
+      <class name="com.blazedemo.tests.NegativeTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:44 IST" name="setUp" finished-at="2026-03-10T00:07:45 IST" duration-ms="1926" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.NegativeTest.testBlankCreditCard()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBlankCreditCard()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:45 IST" name="testBlankCreditCard" description="TC05: Blank credit card" finished-at="2026-03-10T00:07:49 IST" duration-ms="3249" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Booking should NOT be confirmed with blank credit card expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Booking should NOT be confirmed with blank credit card expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:110)
+at org.testng.Assert.failNotEquals(Assert.java:1577)
+at org.testng.Assert.assertFalse(Assert.java:78)
+at com.blazedemo.tests.NegativeTest.testBlankCreditCard(NegativeTest.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBlankCreditCard -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:49 IST" name="tearDown" finished-at="2026-03-10T00:07:49 IST" duration-ms="343" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBlankCreditCard status=FAILURE method=NegativeTest.testBlankCreditCard()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:49 IST" name="setUp" finished-at="2026-03-10T00:07:51 IST" duration-ms="1982" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.NegativeTest.testInvalidCreditCardCharacters()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCreditCardCharacters()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:51 IST" name="testInvalidCreditCardCharacters" description="TC06: Invalid credit card" finished-at="2026-03-10T00:07:54 IST" duration-ms="3310" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Booking should NOT succeed with invalid card characters expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Booking should NOT succeed with invalid card characters expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:110)
+at org.testng.Assert.failNotEquals(Assert.java:1577)
+at org.testng.Assert.assertFalse(Assert.java:78)
+at com.blazedemo.tests.NegativeTest.testInvalidCreditCardCharacters(NegativeTest.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCreditCardCharacters -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:54 IST" name="tearDown" finished-at="2026-03-10T00:07:55 IST" duration-ms="345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testInvalidCreditCardCharacters status=FAILURE method=NegativeTest.testInvalidCreditCardCharacters()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:55 IST" name="setUp" finished-at="2026-03-10T00:07:57 IST" duration-ms="2004" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.blazedemo.tests.NegativeTest.testSameDepartureAndDestination()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSameDepartureAndDestination()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:07:57 IST" name="testSameDepartureAndDestination" description="TC07: Same departure and destination" finished-at="2026-03-10T00:08:07 IST" duration-ms="10227" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Boston
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at com.blazedemo.pages.HomePage.selectDestinationCity(HomePage.java:38)
+at com.blazedemo.tests.NegativeTest.testSameDepartureAndDestination(NegativeTest.java:69)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSameDepartureAndDestination -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded]" started-at="2026-03-10T00:08:07 IST" name="tearDown" finished-at="2026-03-10T00:08:07 IST" duration-ms="311" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSameDepartureAndDestination status=FAILURE method=NegativeTest.testSameDepartureAndDestination()[pri:0, instance:com.blazedemo.tests.NegativeTest@2e570ded] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.blazedemo.tests.NegativeTest -->
+    </test> <!-- Negative Tests -->
+  </suite> <!-- BlazeDemo Test Suite -->
+</testng-results>

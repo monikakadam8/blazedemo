@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BlazeDemo Test Suite]">
+  <listeners>
+    <listener class-name="com.blazedemo.utils.ExtentListener"/>
+  </listeners>
+  <test thread-count="5" name="Negative Tests(failed)">
+    <groups>
+      <run>
+        <include name="negative"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.blazedemo.tests.NegativeTest">
+        <methods>
+          <include name="testBlankCreditCard"/>
+          <include name="testSameDepartureAndDestination"/>
+          <include name="setUp"/>
+          <include name="testInvalidCreditCardCharacters"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.blazedemo.tests.NegativeTest -->
+    </classes>
+  </test> <!-- Negative Tests(failed) -->
+</suite> <!-- Failed suite [BlazeDemo Test Suite] -->
